@@ -1,0 +1,281 @@
+.meesho {
+    margin-top: 20px;
+    margin-left: 80px;
+}
+
+.lebel {
+    width: 600px;
+    height: 40px;
+    border-radius: 5px;
+    font-size: large;
+    margin-top: 13px;
+}
+
+.flex {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.same {
+    display: flex;
+    gap: 90px;
+}
+
+.box {
+    display: flex;
+    gap: 80px;
+    font-size: larger;
+}
+
+.short {
+    font-size: larger;
+    gap: 20;
+}
+
+.png {
+    margin-left: 20px;
+}
+
+.background {
+    background-image: url(https://images.meesho.com/images/marketing/1746425994914.webp);
+    height: 500px;
+}
+
+.vibe {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-left: 80%;
+    font-size: larger;
+}
+
+.kids {
+    margin-top: 200px;
+}
+
+.young {
+    margin-top: 200px;
+}
+
+.button {
+    width: 200px;
+    height: 60px;
+    border-radius: 10px;
+    font-size: larger;
+}
+
+.money {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    border: solid 1px;
+    border-radius: 10px;
+}
+
+.case {
+    display: flex;
+}
+
+
+.year {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.wear {
+    text-align: center;
+}
+
+
+.backgroundimage {
+    background-image: url(https://images.meesho.com/images/marketing/1744698265981.webp);
+    height: 600px;
+}
+
+.men {
+    width: 300px;
+    height: 80px;
+    border: 5px solid E5C17D;
+    font-size: larger;
+    margin-top: 480px;
+    margin-left: 70px;
+    background-color: #512D1B;
+    color: #E5C17D;
+}
+
+.sunny {
+   margin-top: -450px;
+    margin-left: 800px;
+ 
+    display: flex;
+}
+
+.sunny2 {
+   margin-top: -20px;
+    margin-left: 800px;
+ 
+    display: flex;
+
+}
+
+
+
+.women {
+    margin-left: 600px;
+    gap: 30px;
+    margin-bottom: 250px;
+}
+
+.his {
+    display: flex;
+}
+
+.what {
+    margin-top: 20px;
+    margin-left: 40px;
+
+}
+
+.backgroundimagee {
+    background-image: url(https://images.meesho.com/images/marketing/1744698143534.webp);
+    height: 500px;
+    width: 100%;
+
+}
+
+.sir {
+    margin-left: 500px;
+    gap: 40px;
+}
+
+.match {
+    width: 150px;
+    height: 40px;
+    background-color: #E5C17D;
+    border-radius: 10px;
+}
+
+.mine {
+    display: flex;
+    margin-left: 500px;
+}
+
+.number {
+    margin-top: 50px;
+    gap: 40px;
+}
+
+.plus {
+    border: 1px solid;
+    border-radius: 5px;
+    width: 350px;
+    height: 30px;
+    font-size: large;
+}
+
+
+.front {
+    width: 25%;
+}
+
+.search {
+    width: 350px;
+    height: 30px;
+    border: 1px solid;
+    border-radius: 5px;
+    font-size: large;
+}
+
+.shirt {
+    color: grey;
+}
+
+
+.day {
+    color: purple;
+    margin-left: 15px;
+}
+
+.size {
+    border-radius: 10px;
+    height: 30px;
+    width: 100px;
+}
+
+
+
+
+.more {
+    gap: 10px;
+}
+
+.line {
+    gap: 50px;
+}
+
+
+.graphic {
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+
+
+.backend {
+    width: 75%;
+}
+
+.lock {
+    color: white;
+    border-radius: 15px;
+    background-color: mediumseagreen;
+}
+
+
+.open {
+    border: 1px solid grey;
+    border-radius: 10px;
+    width: 200px;
+    padding: 5px;
+}
+
+
+.red {
+    color: grey;
+}
+
+.shahin {
+    display: flex;
+    gap: 30px;
+}
+
+.think {
+    display: flex;
+    gap: 90px;
+}
+
+.music {
+    background-color: black;
+    width: 160px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+
+.font {
+    display: flex;
+    gap: 10px;
+}
+
+.night {
+    display: flex;
+    gap: 80px;
+}
+
+.family {
+    border: 1px solid grey;
+    background-color: white;
+    border-radius: 10px;
+    width: 90%;
+    justify-content: center;
+}
